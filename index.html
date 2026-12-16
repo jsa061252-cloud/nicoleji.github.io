@@ -104,6 +104,7 @@ html[data-lang="ko"] .sec-head h2 { font-family: var(--body); font-weight: 600; 
 .rows > div { display: grid; grid-template-columns: 96px 1fr; gap: 16px; }
 .rows dt { font-family: var(--mono); font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); padding-top: 4px; }
 .rows dd { margin: 0; max-width: 62ch; }
+.hl { margin: -6px 0 0; font-size: 14.5px; font-weight: 600; color: var(--marker-ink); background: var(--marker); padding: 6px 12px; justify-self: start; border-radius: 4px; }
 .result { background: var(--marker); color: var(--marker-ink); padding: 1px 4px; font-weight: 500; }
 .links { display: flex; flex-wrap: wrap; gap: 8px; }
 .todo { font-family: var(--mono); font-size: 12px; border: 1px dashed var(--muted); color: var(--muted); padding: 4px 10px; border-radius: 999px; }
@@ -112,7 +113,7 @@ html[data-lang="ko"] .sec-head h2 { font-family: var(--body); font-weight: 600; 
 .lk { display: inline-flex; align-items: center; gap: 6px; font-size: 13.5px; font-weight: 500; text-decoration: none; color: var(--navy); border: 1px solid var(--navy); padding: 5px 12px; border-radius: 999px; transition: background .15s, color .15s; }
 .lk::after { content: "↗"; font-size: 12px; }
 .lk:hover { background: var(--navy); color: var(--paper); }
-.clipping { margin: 4px 0 0; display: grid; gap: 8px; max-width: 560px; }
+.clipping { margin: 4px 0 0; display: grid; gap: 8px; max-width: 380px; }
 .clipping img { width: 100%; height: auto; display: block; border: 1px solid var(--rule); background: #fff; }
 .clipping figcaption { font-size: 13px; color: var(--muted); }
 .clipstrip { display: flex; gap: 14px; overflow-x: auto; padding: 2px 2px 10px; scroll-snap-type: x proximity; }
@@ -234,17 +235,16 @@ html[data-lang="ko"] footer .big { font-family: var(--body); font-weight: 600; f
         <div class="case-body">
           <h3 class="en">Wegovy, from daily monitoring to digital content</h3>
           <h3 class="ko">위고비, 데일리 모니터링부터 디지털 콘텐츠까지</h3>
+          <p class="hl"><span class="en">2 → 1 person · Weekly report delivered within office hours</span><span class="ko">2인 → 1인 · 주간 리포트 업무 시간 안에 완료</span></p>
           <dl class="rows">
-            <div><dt><span class="en">Challenge</span><span class="ko">과제</span></dt>
-              <dd><span class="en">Media monitoring and reporting for a high-profile obesity treatment. The weekly report was written by two people and reached the client after office hours.</span><span class="ko">관심도가 높은 비만 치료제의 미디어 모니터링과 리포팅. 기존에는 2인이 주간 리포트를 작성했고, 고객사 전달은 업무 시간 이후에 이뤄졌습니다.</span></dd></div>
-            <div><dt><span class="en">Monitoring</span><span class="ko">모니터링</span></dt>
-              <dd><span class="en">Send the daily monitoring every morning, collecting hundreds of articles a week and classifying sentiment every day.</span><span class="ko">데일리 모니터링을 매일 오전에 전달하며, 매주 수백 건의 기사를 모으고 매일 센티먼트를 분류합니다.</span></dd></div>
             <div><dt><span class="en">Reports</span><span class="ko">리포트</span></dt>
-              <dd><span class="en">Took over the weekly report on my own (<span class="result">50% resource reduction</span>) and reorganized the workflow so internal review through final client delivery is done <span class="result">within office hours</span>. Write bilingual weekly and monthly reports on coverage tone, brand visibility, and issues and risks, with next-week implications and responses in line with media inquiry guidelines.</span><span class="ko">주간 리포트를 혼자 맡아(<span class="result">투입 인력 50% 절감</span>) 내부 검토부터 고객사 최종본 송부까지 <span class="result">업무 시간 안에 완료</span>하도록 업무 흐름을 정리했습니다. 국·영문 주간·월간 리포트로 보도 톤, 브랜드 가시성, 이슈와 리스크를 분석하고 미디어 문의 규정에 맞춰 차주 시사점과 대응 방향을 제안합니다.</span></dd></div>
+              <dd><span class="en">Took over a two-person bilingual weekly report (<span class="result">50% fewer hours</span>) and moved delivery <span class="result">within office hours</span></span><span class="ko">2인이 하던 국·영문 주간 리포트를 단독 작성(<span class="result">투입 인력 50% 절감</span>), <span class="result">업무 시간 안에</span> 송부</span></dd></div>
+            <div><dt><span class="en">Monitoring</span><span class="ko">모니터링</span></dt>
+              <dd><span class="en">Daily monitoring every morning; hundreds of articles and sentiment each week</span><span class="ko">매일 오전 데일리 모니터링, 매주 수백 건 기사·센티먼트 분석</span></dd></div>
             <div><dt><span class="en">Digital content</span><span class="ko">디지털 콘텐츠</span></dt>
-              <dd><span class="en">Planned YouTube and Instagram content and served as the main point of contact between the client and the production agency, from concept through publication, and produced the final deliverables.</span><span class="ko">유튜브·인스타그램 콘텐츠를 기획하고, 콘셉트 기획부터 발행까지 고객사와 제작사 간 커뮤니케이션을 주도했으며 최종 결과물을 제작했습니다.</span></dd></div>
+              <dd><span class="en">Planned YouTube and Instagram content; led client–agency communication through publication</span><span class="ko">유튜브·인스타그램 콘텐츠 기획, 발행까지 고객사·제작사 커뮤니케이션 주도</span></dd></div>
             <div><dt><span class="en">Interview</span><span class="ko">인터뷰</span></dt>
-              <dd><span class="en">Wrote the pre-interview briefing books for both the media and the medical expert, attended the interview, and handled the follow-ups.</span><span class="ko">의료 전문가 언론 인터뷰를 앞두고 매체용·연자용 브리핑북을 모두 작성했고, 인터뷰에 참석해 후속 업무까지 진행했습니다.</span></dd></div>
+              <dd><span class="en">Wrote media and speaker briefing books for an expert interview; handled follow-ups</span><span class="ko">의료 전문가 인터뷰 매체용·연자용 브리핑북 작성, 후속 대응</span></dd></div>
           </dl>
           <div class="linkgroup">
             <span class="lg-label">YouTube</span>
@@ -273,15 +273,14 @@ html[data-lang="ko"] footer .big { font-family: var(--body); font-weight: 600; f
         <div class="case-body">
           <h3 class="en">J&amp;J MedTech, media relations aligned with global messaging</h3>
           <h3 class="ko">J&amp;J 메드테크, 글로벌 메시지에 맞춘 미디어 대응</h3>
+          <p class="hl"><span class="en">Led English calls with APAC · JoongAng Ilbo print feature</span><span class="ko">APAC 영어 회의 진행 · 중앙일보 지면 기획기사</span></p>
           <dl class="rows">
-            <div><dt><span class="en">Challenge</span><span class="ko">과제</span></dt>
-              <dd><span class="en">Communicating a regulated medical device business in Korea while staying aligned with global messaging and approval processes.</span><span class="ko">글로벌 메시지와 승인 절차를 지키면서 국내에서 의료기기 사업을 알리는 일입니다.</span></dd></div>
             <div><dt><span class="en">Inquiries</span><span class="ko">미디어 문의</span></dt>
-              <dd><span class="en">Led English-language video conferences with the APAC team and handled media inquiries, securing approved responses and delivering timely, accurate answers to reporters.</span><span class="ko">APAC 팀과의 영어 화상 회의를 직접 진행하고, 미디어 문의에 승인된 답변을 확보해 기자에게 신속하고 정확하게 전달했습니다.</span></dd></div>
+              <dd><span class="en">Secured approved answers through English video calls with APAC; responded to reporters</span><span class="ko">APAC 팀과 영어 화상 회의로 승인 답변 확보, 기자 대응</span></dd></div>
             <div><dt><span class="en">Press</span><span class="ko">보도</span></dt>
-              <dd><span class="en">Developed and distributed Korean press releases through each approval round, including product launches such as VARIPULSE Pro.</span><span class="ko">승인 단계마다 고객사 피드백을 반영해 '베리펄스 프로' 출시 등 국문 보도자료를 작성·배포했습니다.</span></dd></div>
+              <dd><span class="en">Korean press releases through each approval round, including VARIPULSE Pro</span><span class="ko">'베리펄스 프로' 등 승인 단계별 국문 보도자료 작성·배포</span></dd></div>
             <div><dt><span class="en">Feature</span><span class="ko">기획기사</span></dt>
-              <dd><span class="en">Also handled a JoongAng Ilbo print feature on atrial fibrillation, from setting the story angle through publication.</span><span class="ko">중앙일보 심방세동 지면 기획기사도 앵글 기획부터 게재까지 맡았습니다.</span></dd></div>
+              <dd><span class="en">JoongAng Ilbo atrial fibrillation feature, from story angle to publication</span><span class="ko">중앙일보 심방세동 기획기사, 앵글 기획부터 게재까지</span></dd></div>
           </dl>
           <div class="linkgroup">
             <span class="lg-label"><span class="en">Press release coverage</span><span class="ko">보도자료 게재</span></span>
@@ -306,19 +305,18 @@ html[data-lang="ko"] footer .big { font-family: var(--body); font-weight: 600; f
         <div class="case-body">
           <h3 class="en">Repositioning Dreamus Company as a 360 music business</h3>
           <h3 class="ko">드림어스컴퍼니, 음악 360 비즈니스 기업으로</h3>
+          <p class="hl"><span class="en">5 executive interviews · Positioned as a 360 music business</span><span class="ko">경영진 인터뷰 5건 · '음악 360 비즈니스' 포지셔닝</span></p>
           <dl class="rows">
             <div><dt><span class="en">Goal</span><span class="ko">과제</span></dt>
-              <dd><span class="en">Dreamus Company was widely seen as the company behind a music streaming app. Through interviews, features, press releases, and journalist meetings, I built its recognition as a 360 music business spanning distribution, platforms (FLO, FLO ZIP), fandom, merchandise, and concerts.</span><span class="ko">드림어스컴퍼니는 음악 플랫폼 회사라는 인식이 강했습니다. 인터뷰, 기획기사, 보도자료, 기자 미팅을 통해 유통·플랫폼(플로, 플로집)·팬덤·MD·공연을 아우르는 '음악 360 비즈니스' 기업으로 인지도를 쌓았습니다.</span></dd></div>
-            <div><dt><span class="en">Media</span><span class="ko">미디어 관계</span></dt>
-              <dd><span class="en">Maintain relationships with IT and industry reporters as well as culture and entertainment reporters.</span><span class="ko">IT·중기·산업 분야 기자와 문화·엔터 분야 기자 모두와 관계를 이어가고 있습니다.</span></dd></div>
-            <div><dt><span class="en">Press</span><span class="ko">보도</span></dt>
-              <dd><span class="en">Wrote and distributed corporate and service press releases, from FLO and FLO ZIP launches to partnerships and fan engagement programs, and pitched feature articles, all tied back to the core message of a 360 music business.</span><span class="ko">플로·플로집 신규 서비스부터 제휴, 팬 참여 프로그램까지 기업·서비스 보도자료를 작성·배포하고 기획기사를 피칭하며, 모두 '음악 360 비즈니스'라는 핵심 메시지로 연결했습니다.</span></dd></div>
-            <div><dt><span class="en">Events</span><span class="ko">행사</span></dt>
-              <dd><span class="en">Supported a <span class="result">20+ media roundtable</span> and interviews, from journalist outreach and preparation to follow-ups.</span><span class="ko"><span class="result">20여 개 매체 라운드테이블</span>과 인터뷰를 지원하며 기자 섭외, 준비, 후속 대응을 맡았습니다.</span></dd></div>
+              <dd><span class="en">Shift perception from a streaming company to a 360 music business</span><span class="ko">음악 플랫폼 회사 → '음악 360 비즈니스' 기업으로 인식 전환</span></dd></div>
             <div><dt><span class="en">Interviews</span><span class="ko">인터뷰</span></dt>
-              <dd><span class="en">Handled executive interviews end to end: prepared the Q&amp;A briefing, delivered a post-interview summary to the reporter, then reviewed the published article and coordinated a correction (an executive title) with the reporter.</span><span class="ko">경영진 인터뷰를 처음부터 끝까지 맡았습니다. 질의서를 정리하고, 인터뷰 후 정리본을 기자에게 전달했으며, 게재된 기사를 확인해 직함 수정 사항을 기자와 소통해 반영했습니다.</span></dd></div>
+              <dd><span class="en">Q&amp;A briefs and post-interview summaries, through post-publication corrections</span><span class="ko">경영진 인터뷰 질의서·정리본 작성, 게재 후 직함 수정 소통까지</span></dd></div>
+            <div><dt><span class="en">Press</span><span class="ko">보도</span></dt>
+              <dd><span class="en">Corporate and service releases (FLO, FLO ZIP) and feature pitches, all tied to one core message</span><span class="ko">플로·플로집 등 기업·서비스 보도자료와 기획기사 피칭, 하나의 핵심 메시지로 연결</span></dd></div>
+            <div><dt><span class="en">Media</span><span class="ko">미디어 관계</span></dt>
+              <dd><span class="en">IT, industry, and culture reporters; a <span class="result">20+ media roundtable</span></span><span class="ko">IT·산업·중기 및 문화·엔터 기자 관계, <span class="result">20여 개 매체 라운드테이블</span></span></dd></div>
             <div><dt><span class="en">Reports</span><span class="ko">리포트</span></dt>
-              <dd><span class="en">Write the monthly client meeting report every month, summarizing client discussions and separating client and agency action items.</span><span class="ko">매달 월간 고객사 미팅 보고서를 작성합니다. 고객사 논의 내용을 정리하고, 고객사와 에이전시의 할 일을 구분해 담습니다.</span></dd></div>
+              <dd><span class="en">Monthly client meeting reports</span><span class="ko">매월 고객사 미팅 보고서 작성</span></dd></div>
           </dl>
           <div class="linkgroup">
             <span class="lg-label"><span class="en">Interviews &amp; coverage in print</span><span class="ko">인터뷰·기획 지면</span></span>
